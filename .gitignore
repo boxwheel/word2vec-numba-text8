@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env
+.provisioned
+.mcp.json
+CLAUDE.md
+RESEARCH_PRIMER.md
+bin/publish-repo
+venv/
+*.zip
+# Large data files — too big for GitHub
+text8
+questions-words.txt
+artifacts/vectors.txt
+artifacts/vectors_dim200.txt
